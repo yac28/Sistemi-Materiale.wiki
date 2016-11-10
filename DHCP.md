@@ -7,7 +7,7 @@ In questo esempio vedremo un esercizio in Cisco Packet Tracer nel quale configur
 
 ***
 
-Costruita la rete andiamo a dirigerci nella CLI del Router0 e digitiamo **enable** e subito dopo aver premuto invio digitiamo **configure terminal** e premiamo invio.
+Costruita la rete (immagine DHCP0 nella cartella DHCP), andiamo a dirigerci nella CLI del Router0 e digitiamo **enable** e subito dopo aver premuto invio digitiamo **configure terminal** e premiamo invio.
 
 ***
 
@@ -27,10 +27,12 @@ Subito dopo digitiamo **ip address 192.168.1.254 255.255.255.0** (nel mio caso i
 Infine digitiamo **no shut** per accendere la porta e usciamo con **exit**.
 
 ***
- 
-Per concludere andiamo su un PC e apriamo il terminale (prompt dei comandi) e digitiamo **ipconfig /renew** (per richiedere un indirizzo IP) e poco dopo avremo la risposta.
+
+Per concludere andiamo su un PC e apriamo il terminale (prompt dei comandi) e digitiamo **ipconfig /renew** (per richiedere un indirizzo IP) e poco dopo avremo la risposta (immagine DHCP2 nella cartella DHCP). Se lo si vuole fare graficamente basta andare nella sezione IPConfiguration e settare la scelta su DHCP (immagine DHCP1 nella cartella DHCP).
 
 ***
+
+Esercizio disponibile nella cartella DHCP.
 
 FINE
 
