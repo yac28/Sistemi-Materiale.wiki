@@ -32,7 +32,7 @@ Per concludere andiamo su un PC e apriamo il terminale (prompt dei comandi) e di
 
 ***
 
-Esercizio disponibile nella cartella DHCP.
+Esercizio disponibile nella cartella DHCP
 
 FINE
 
