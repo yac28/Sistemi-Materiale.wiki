@@ -9,7 +9,7 @@ Sia dato il caso di un'azienda che vuole segmentare la propria rete locale in 3 
 
 ***
 
-1. Realizzata la struttura della rete locale(configurando tutti gli host con un IP,Maschera e Gateway di default) accedere allo switch e dirigersi nel CLI.
+1. Realizzata la struttura della rete locale {immagine VLAN0 nella cartella VLAN} (configurando tutti gli host con un IP,Maschera e Gateway di default) accedere allo switch e dirigersi nel CLI.
 
 ***
 
@@ -49,5 +49,7 @@ Dirigersi nella modalità di configurazione dello switch con **configure termina
 Fatto ciò uscire con **exit** e ripetere questo passaggio per tutte le porte connesse utilizzate dallo switch.
 
 ***
+
+Esercizio disponibile nella cartella VLAN
 
 FINE
