@@ -7,7 +7,7 @@ Ecco come creare una VPN con Cisco Packet Tracer
 ***
  
 Premesso che vogliamo costruire una VPN con Tunneling, una connessione protetta, tra 2 host e per realizzarlo ci forniamo degli standard di Tunneling ISAKMP (Internet Security Association and Key Management Protocol) e IPsec
-Costruita la rete (vedi immagine VPN0 nella cartella VPN) andiamo sul CLI del Router0.
+Costruita la rete, andiamo sul CLI del Router0.
 
 ***
 
